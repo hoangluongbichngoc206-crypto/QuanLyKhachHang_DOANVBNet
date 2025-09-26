@@ -1,0 +1,12 @@
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\WindowsApplication1.vbprojResolveAssemblyReference.cache
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\WindowsApplication1.vbproj.GenerateResource.Cache
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\bin\Debug\DO_AN_VB.exe.config
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\bin\Debug\DO_AN_VB.exe
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\bin\Debug\DO_AN_VB.pdb
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\bin\Debug\DO_AN_VB.xml
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\DO_AN_VB.F_QLKH.resources
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\DO_AN_VB.F_DangNhap.resources
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\DO_AN_VB.Resources.resources
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\DO_AN_VB.exe
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\DO_AN_VB.xml
+D:\ĐỒ ÁN\WindowsApplication1\WindowsApplication1\obj\Debug\DO_AN_VB.pdb
